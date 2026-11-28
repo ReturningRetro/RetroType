@@ -74,7 +74,7 @@ RetroType is tuned for:
 - Minimal Phone
 - P26
 - Q25
-- Sidephone (Compact QWERTY tile)
+- Sidephone (Compact QWERTY and T9 tiles)
 - Titan 2 Elite
 
 It also works on **any Android phone** with its own on-screen keyboard. Android 10 or newer.
